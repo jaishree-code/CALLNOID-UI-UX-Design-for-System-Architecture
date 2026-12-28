@@ -1,0 +1,6 @@
+{
+  "name": "CALLNOID.com Portal",
+  "description": "Automotive telemetry, employee operations, file management, reporting, product analysis, and bike hardware monitoring portal for CALLNOID.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
